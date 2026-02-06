@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine Week - Day 3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: #ffe6f2;
+            padding: 20px;
+        }
+        img{
+            width: 180px;
+            margin-bottom: 15px;
+        }
+        h2{
+            color: #ff4d88;
+        }
+        button{
+            display: block;
+            margin: 10px auto;
+            padding: 12px 20px;
+            width: 80%;
+            max-width: 320px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            background: #ff6699;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover{
+            background: #ff3366;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sticker -->
+    <img src="sticker_day3.png" alt="Sticker">
+
+    <h2>Sirji ki apka swagat hai ek new day m 💖</h2>
+
+    <p>From the given options, what I love most?<br>Select one 👇</p>
+
+    <button onclick="checkAnswer('a')">a) you</button>
+    <button onclick="checkAnswer('b')">b) option a</button>
+    <button onclick="checkAnswer('c')">c) both option a and b are correct</button>
+
+    <script>
+        function checkAnswer(option){
+            if(option === 'c'){
+                window.location.href = "happy_chocolate_day.html";
+            } else {
+                window.location.href = "reward_page.html";
+            }
+        }
+    </script>
+
+</body>
+</html>
